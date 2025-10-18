@@ -1,8 +1,38 @@
+/*body {*/
+/*    font-family: "Segoe UI", Arial, sans-serif;*/
+/*    background: #f5f7fa;*/
+/*    margin: 0;*/
+/*    padding: 0;*/
+/*}*/
+
+/*header {*/
+/*    background: #222;*/
+/*    color: #fff;*/
+/*    padding: 1em 2em;*/
+/*    display: flex;*/
+/*    justify-content: space-between;*/
+/*    align-items: center;*/
+/*}*/
+
+/*.logo {*/
+/*    font-size: 1.5em;*/
+/*}*/
+
+/*.menu a {*/
+/*    color: #ddd;*/
+/*    margin-left: 20px;*/
+/*    text-decoration: none;*/
+/*    transition: color 0.3s;*/
+/*}*/
+
+/*.menu a:hover,*/
+/*.menu a.active {*/
+/*    color: #00bcd4;*/
+/*}*/
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    background: #f5f7fa;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
     margin: 0;
-    padding: 0;
 }
 
 header {
@@ -29,6 +59,7 @@ header {
 .menu a.active {
     color: #00bcd4;
 }
+
 
 .visitlog-container {
     max-width: 800px;

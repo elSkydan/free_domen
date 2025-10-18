@@ -1,60 +1,85 @@
-/* --- Базовые стили --- */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 body {
-  font-family: 'Roboto', sans-serif;
-  background-color: #f4f7fc;
-  color: #333;
-  line-height: 1.6;
-  padding-top: 20px;
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
 }
 
-a {
-  color: #007bff;
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-/* --- Хедер --- */
 header {
-  background-color: #1d3557;
-  color: white;
-  padding: 15px 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: #222;
+    color: #fff;
+    padding: 1em 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-header .logo {
-  font-size: 24px;
-  font-weight: 700;
+.logo {
+    font-size: 1.5em;
 }
 
-nav .menu a {
-  margin-left: 20px;
-  font-size: 16px;
-  color: #ffffff;
-  font-weight: 500;
+.menu a {
+    color: #ddd;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: color 0.3s;
 }
 
-nav .menu a.active {
-  color: #00bfae;
+.menu a:hover,
+.menu a.active {
+    color: #00bcd4;
 }
+/*!* --- Базовые стили --- *!*/
+/** {*/
+/*  margin: 0;*/
+/*  padding: 0;*/
+/*  box-sizing: border-box;*/
+/*}*/
 
-nav .menu a:hover {
-  color: #ffffff;
-}
+/*body {*/
+/*  font-family: 'Roboto', sans-serif;*/
+/*  background-color: #f4f7fc;*/
+/*  color: #333;*/
+/*  line-height: 1.6;*/
+/*  !*padding-top: 20px;*!*/
+/*  display: flex;*/
+/*  flex-direction: column;*/
+/*  min-height: 100vh;*/
+/*}*/
+
+/*a {*/
+/*  color: #007bff;*/
+/*  text-decoration: none;*/
+/*}*/
+
+/*a:hover {*/
+/*  text-decoration: underline;*/
+/*}*/
+
+/*!* --- Хедер --- *!*/
+/*header {*/
+/*    background: #222;*/
+/*    color: #fff;*/
+/*    padding: 1em 2em;*/
+/*    display: flex;*/
+/*    justify-content: space-between;*/
+/*    align-items: center;*/
+/*}*/
+
+/*.logo {*/
+/*  font-size: 24px;*/
+/*}*/
+
+/*.menu a {*/
+/*    color: #ddd;*/
+/*    margin-left: 20px;*/
+/*    text-decoration: none;*/
+/*    transition: color 0.3s;*/
+/*}*/
+
+/*.menu a:hover,*/
+/*.menu a.active {*/
+/*    color: #00bcd4;*/
+/*}*/
 
 /* --- Контейнер комментариев --- */
 main.comments-container {
@@ -64,6 +89,17 @@ main.comments-container {
   background-color: white;
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    display: block;
+    font-size: 2em;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
 }
 
 h2 {
